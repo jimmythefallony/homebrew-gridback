@@ -2,8 +2,8 @@
 # frozen_string_literal: true
 
 cask "gridback" do
-  version "0.3.7"
-  sha256 "839bfe63119bcc5fd842f03989612937bc3ac5516004044a780b018d9eaee106"
+  version "0.4.0"
+  sha256 "d87bef8e17c9e530c3dfdda879cc3fa35006b2876ce5da7d686207494c13d1ff"
 
   url "https://github.com/jimmythefallony/gridback/releases/download/v#{version}/GridBack-v#{version}.zip"
   name "GridBack"
